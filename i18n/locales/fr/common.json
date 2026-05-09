@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "brands": "Marques",
+    "projects": "Projets",
+    "settings": "Paramètres",
+    "signOut": "Se déconnecter"
+  },
+  "actions": {
+    "create": "Créer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "upload": "Télécharger",
+    "generate": "Générer",
+    "copy": "Copier",
+    "copied": "Copié !",
+    "regenerate": "Régénérer"
+  },
+  "brand": {
+    "title": "Marques",
+    "new": "Nouvelle marque",
+    "empty": "Aucune marque pour l'instant",
+    "emptyHint": "Créez votre première marque pour commencer",
+    "vault": "Coffre d'identité",
+    "voice": "Ton de marque",
+    "industry": "Secteur",
+    "colors": "Couleurs",
+    "primaryColor": "Couleur principale",
+    "secondaryColor": "Couleur secondaire"
+  },
+  "project": {
+    "title": "Projets",
+    "new": "Nouveau projet",
+    "empty": "Aucun projet pour l'instant",
+    "emptyHint": "Créez un projet pour commencer à localiser du contenu",
+    "sourceLocale": "Langue source",
+    "targetLocale": "Langue cible",
+    "sourceContent": "Contenu source",
+    "localizedContent": "Contenu transcréé",
+    "status": {
+      "draft": "Brouillon",
+      "in_progress": "En cours",
+      "completed": "Terminé"
+    }
+  },
+  "localization": {
+    "title": "Moteur de localisation",
+    "transcreate": "Transcréer avec l'IA",
+    "transcreating": "Transcréation en cours…",
+    "notes": "Notes du transcréateur",
+    "source": "Source",
+    "target": "Transcréation"
+  },
+  "seo": {
+    "title": "Générateur SEO & Métadonnées",
+    "generate": "Générer les métadonnées SEO",
+    "generating": "Génération en cours…",
+    "metaTitle": "Meta Title",
+    "metaDescription": "Meta Description",
+    "ogTitle": "OG Title",
+    "ogDescription": "OG Description",
+    "altText": "Suggestions de texte alternatif",
+    "keywords": "Mots-clés cibles",
+    "addKeyword": "Ajouter un mot-clé…",
+    "targetRegion": "Région cible"
+  },
+  "auth": {
+    "signIn": "Se connecter",
+    "signUp": "Créer un compte",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "fullName": "Nom complet",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Vous avez déjà un compte ?"
+  }
+}

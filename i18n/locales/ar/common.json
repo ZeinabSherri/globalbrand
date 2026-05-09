@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "brands": "العلامات التجارية",
+    "projects": "المشاريع",
+    "settings": "الإعدادات",
+    "signOut": "تسجيل الخروج"
+  },
+  "actions": {
+    "create": "إنشاء",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "upload": "رفع",
+    "generate": "توليد",
+    "copy": "نسخ",
+    "copied": "تم النسخ!",
+    "regenerate": "إعادة التوليد"
+  },
+  "brand": {
+    "title": "العلامات التجارية",
+    "new": "علامة تجارية جديدة",
+    "empty": "لا توجد علامات تجارية بعد",
+    "emptyHint": "أنشئ علامتك التجارية الأولى للبدء",
+    "vault": "خزنة الهوية",
+    "voice": "صوت العلامة التجارية",
+    "industry": "القطاع",
+    "colors": "الألوان",
+    "primaryColor": "اللون الأساسي",
+    "secondaryColor": "اللون الثانوي"
+  },
+  "project": {
+    "title": "المشاريع",
+    "new": "مشروع جديد",
+    "empty": "لا توجد مشاريع بعد",
+    "emptyHint": "أنشئ مشروعاً لبدء ترجمة المحتوى",
+    "sourceLocale": "اللغة المصدر",
+    "targetLocale": "اللغة الهدف",
+    "sourceContent": "المحتوى المصدر",
+    "localizedContent": "المحتوى المُكيَّف",
+    "status": {
+      "draft": "مسودة",
+      "in_progress": "قيد التنفيذ",
+      "completed": "مكتمل"
+    }
+  },
+  "localization": {
+    "title": "محرك التوطين",
+    "transcreate": "التكييف الإبداعي بالذكاء الاصطناعي",
+    "transcreating": "جارٍ التكييف…",
+    "notes": "ملاحظات المترجم",
+    "source": "المصدر",
+    "target": "التكييف الإبداعي"
+  },
+  "seo": {
+    "title": "مولّد تحسين محركات البحث",
+    "generate": "توليد بيانات SEO",
+    "generating": "جارٍ التوليد…",
+    "metaTitle": "عنوان الميتا",
+    "metaDescription": "وصف الميتا",
+    "ogTitle": "عنوان Open Graph",
+    "ogDescription": "وصف Open Graph",
+    "altText": "اقتراحات النص البديل للصور",
+    "keywords": "الكلمات المفتاحية المستهدفة",
+    "addKeyword": "أضف كلمة مفتاحية…",
+    "targetRegion": "المنطقة المستهدفة"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "fullName": "الاسم الكامل",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟"
+  }
+}

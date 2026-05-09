@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "brands": "Brands",
+    "projects": "Projects",
+    "settings": "Settings",
+    "signOut": "Sign out"
+  },
+  "actions": {
+    "create": "Create",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "upload": "Upload",
+    "generate": "Generate",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "regenerate": "Regenerate"
+  },
+  "brand": {
+    "title": "Brands",
+    "new": "New Brand",
+    "empty": "No brands yet",
+    "emptyHint": "Create your first brand to get started",
+    "vault": "Identity Vault",
+    "voice": "Brand Voice",
+    "industry": "Industry",
+    "colors": "Colors",
+    "primaryColor": "Primary color",
+    "secondaryColor": "Secondary color"
+  },
+  "project": {
+    "title": "Projects",
+    "new": "New Project",
+    "empty": "No projects yet",
+    "emptyHint": "Create a project to start localizing content",
+    "sourceLocale": "Source language",
+    "targetLocale": "Target language",
+    "sourceContent": "Source content",
+    "localizedContent": "Transcreated content",
+    "status": {
+      "draft": "Draft",
+      "in_progress": "In Progress",
+      "completed": "Completed"
+    }
+  },
+  "localization": {
+    "title": "Localization Engine",
+    "transcreate": "Transcreate with AI",
+    "transcreating": "Transcreating…",
+    "notes": "Transcreation Notes",
+    "source": "Source",
+    "target": "Transcreation"
+  },
+  "seo": {
+    "title": "SEO & Metadata Generator",
+    "generate": "Generate SEO Metadata",
+    "generating": "Generating…",
+    "metaTitle": "Meta Title",
+    "metaDescription": "Meta Description",
+    "ogTitle": "OG Title",
+    "ogDescription": "OG Description",
+    "altText": "Image Alt Text Suggestions",
+    "keywords": "Target keywords",
+    "addKeyword": "Add a keyword…",
+    "targetRegion": "Target region"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  }
+}
